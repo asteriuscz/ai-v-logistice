@@ -1,0 +1,5 @@
+druh,popis,sazba,jednotka
+závoz skladu,plný kamion (FTL) závod → sklad,1.6,EUR za km a kamion (do 22 t)
+ze skladu,kusová zásilka sklad → zákazník,0.35,EUR za tunokilometr
+přímo ze závodu,kusová zásilka závod → zákazník,0.35,EUR za tunokilometr
+silniční koeficient,skutečná vzdálenost po silnici ≈ vzdušná × koeficient,1.25,-

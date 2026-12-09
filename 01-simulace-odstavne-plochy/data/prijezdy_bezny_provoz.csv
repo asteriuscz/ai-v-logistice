@@ -1,0 +1,890 @@
+kamion_id,prijezd,dopravce,odkud,privezene_plne_nastavby
+B0001,2026-10-05 00:00,SeverCargo,Hradec Králové,1
+B0002,2026-10-05 00:41,SeverCargo,Plzeň,2
+B0003,2026-10-05 00:43,TransLib,Brno,2
+B0004,2026-10-05 01:18,EuroBox,Hradec Králové,2
+B0005,2026-10-05 02:06,Kurýr Plus,Hradec Králové,2
+B0006,2026-10-05 02:46,TransLib,Brno,2
+B0007,2026-10-05 02:57,TransLib,Plzeň,2
+B0008,2026-10-05 03:19,SeverCargo,Plzeň,2
+B0009,2026-10-05 03:43,TransLib,Wrocław,2
+B0010,2026-10-05 04:42,SeverCargo,Drážďany,2
+B0011,2026-10-05 04:46,EuroBox,Brno,2
+B0012,2026-10-05 04:48,SeverCargo,Ostrava,2
+B0013,2026-10-05 05:45,TransLib,Brno,2
+B0014,2026-10-05 06:15,TransLib,Praha,2
+B0015,2026-10-05 06:41,EuroBox,Praha,2
+B0016,2026-10-05 06:56,SeverCargo,Drážďany,2
+B0017,2026-10-05 07:47,Kurýr Plus,Plzeň,1
+B0018,2026-10-05 08:16,TransLib,Plzeň,2
+B0019,2026-10-05 08:39,SeverCargo,Drážďany,2
+B0020,2026-10-05 09:45,EuroBox,Plzeň,2
+B0021,2026-10-05 10:21,EuroBox,Hradec Králové,1
+B0022,2026-10-05 11:24,EuroBox,Praha,2
+B0023,2026-10-05 13:49,SeverCargo,Ostrava,2
+B0024,2026-10-05 14:07,EuroBox,Ostrava,2
+B0025,2026-10-05 15:16,SeverCargo,Plzeň,2
+B0026,2026-10-05 16:03,TransLib,Hradec Králové,2
+B0027,2026-10-05 16:06,TransLib,Brno,1
+B0028,2026-10-05 19:12,TransLib,Wrocław,2
+B0029,2026-10-05 19:30,SeverCargo,Plzeň,2
+B0030,2026-10-05 20:53,EuroBox,Plzeň,2
+B0031,2026-10-05 21:53,Kurýr Plus,Brno,2
+B0032,2026-10-05 22:20,EuroBox,Hradec Králové,2
+B0033,2026-10-05 22:26,Kurýr Plus,Plzeň,1
+B0034,2026-10-05 23:24,TransLib,Plzeň,2
+B0035,2026-10-05 23:42,EuroBox,Praha,2
+B0036,2026-10-05 23:55,TransLib,Plzeň,2
+B0037,2026-10-06 00:44,EuroBox,Ostrava,2
+B0038,2026-10-06 03:24,TransLib,Brno,1
+B0039,2026-10-06 03:25,EuroBox,Drážďany,1
+B0040,2026-10-06 03:41,Kurýr Plus,Drážďany,2
+B0041,2026-10-06 04:27,TransLib,Wrocław,2
+B0042,2026-10-06 04:36,SeverCargo,Praha,2
+B0043,2026-10-06 04:49,TransLib,Drážďany,2
+B0044,2026-10-06 05:07,TransLib,Praha,2
+B0045,2026-10-06 05:42,SeverCargo,Ostrava,2
+B0046,2026-10-06 06:05,Kurýr Plus,Hradec Králové,1
+B0047,2026-10-06 06:07,TransLib,Drážďany,2
+B0048,2026-10-06 06:35,SeverCargo,Ostrava,2
+B0049,2026-10-06 06:44,EuroBox,Plzeň,2
+B0050,2026-10-06 07:01,TransLib,Wrocław,1
+B0051,2026-10-06 07:47,EuroBox,Brno,2
+B0052,2026-10-06 09:40,TransLib,Praha,2
+B0053,2026-10-06 10:16,TransLib,Drážďany,2
+B0054,2026-10-06 10:20,TransLib,Brno,2
+B0055,2026-10-06 11:55,Kurýr Plus,Wrocław,2
+B0056,2026-10-06 11:58,TransLib,Hradec Králové,2
+B0057,2026-10-06 12:29,SeverCargo,Drážďany,2
+B0058,2026-10-06 15:25,EuroBox,Ostrava,1
+B0059,2026-10-06 15:49,SeverCargo,Hradec Králové,2
+B0060,2026-10-06 16:54,TransLib,Drážďany,2
+B0061,2026-10-06 17:45,EuroBox,Ostrava,2
+B0062,2026-10-06 18:24,EuroBox,Brno,2
+B0063,2026-10-06 19:52,TransLib,Wrocław,2
+B0064,2026-10-06 20:07,SeverCargo,Wrocław,1
+B0065,2026-10-06 20:47,SeverCargo,Hradec Králové,2
+B0066,2026-10-06 21:23,TransLib,Plzeň,2
+B0067,2026-10-06 23:33,TransLib,Wrocław,2
+B0068,2026-10-06 23:38,SeverCargo,Plzeň,2
+B0069,2026-10-07 00:16,SeverCargo,Plzeň,2
+B0070,2026-10-07 00:17,TransLib,Drážďany,2
+B0071,2026-10-07 00:32,TransLib,Plzeň,2
+B0072,2026-10-07 00:50,TransLib,Plzeň,2
+B0073,2026-10-07 00:55,TransLib,Hradec Králové,2
+B0074,2026-10-07 00:58,EuroBox,Plzeň,2
+B0075,2026-10-07 01:47,TransLib,Brno,2
+B0076,2026-10-07 02:23,Kurýr Plus,Wrocław,2
+B0077,2026-10-07 02:54,TransLib,Wrocław,2
+B0078,2026-10-07 03:11,TransLib,Praha,2
+B0079,2026-10-07 03:26,TransLib,Ostrava,2
+B0080,2026-10-07 03:35,Kurýr Plus,Hradec Králové,2
+B0081,2026-10-07 03:53,EuroBox,Brno,2
+B0082,2026-10-07 04:00,EuroBox,Ostrava,2
+B0083,2026-10-07 04:02,Kurýr Plus,Drážďany,2
+B0084,2026-10-07 04:02,SeverCargo,Drážďany,2
+B0085,2026-10-07 05:11,TransLib,Brno,1
+B0086,2026-10-07 05:54,Kurýr Plus,Drážďany,2
+B0087,2026-10-07 06:20,EuroBox,Wrocław,2
+B0088,2026-10-07 06:47,TransLib,Drážďany,2
+B0089,2026-10-07 08:12,EuroBox,Praha,2
+B0090,2026-10-07 11:05,TransLib,Brno,2
+B0091,2026-10-07 11:52,EuroBox,Wrocław,2
+B0092,2026-10-07 12:00,SeverCargo,Ostrava,1
+B0093,2026-10-07 12:58,TransLib,Brno,2
+B0094,2026-10-07 15:08,EuroBox,Drážďany,2
+B0095,2026-10-07 18:47,TransLib,Plzeň,2
+B0096,2026-10-07 19:29,TransLib,Brno,2
+B0097,2026-10-07 19:35,EuroBox,Brno,2
+B0098,2026-10-07 20:03,SeverCargo,Wrocław,2
+B0099,2026-10-07 20:15,TransLib,Wrocław,2
+B0100,2026-10-07 20:48,TransLib,Praha,2
+B0101,2026-10-07 21:53,EuroBox,Drážďany,2
+B0102,2026-10-07 22:03,EuroBox,Hradec Králové,2
+B0103,2026-10-07 22:25,TransLib,Praha,2
+B0104,2026-10-07 22:35,TransLib,Wrocław,2
+B0105,2026-10-07 22:41,TransLib,Hradec Králové,2
+B0106,2026-10-08 01:07,TransLib,Plzeň,2
+B0107,2026-10-08 01:51,SeverCargo,Drážďany,2
+B0108,2026-10-08 02:48,SeverCargo,Drážďany,1
+B0109,2026-10-08 03:54,TransLib,Ostrava,2
+B0110,2026-10-08 03:56,SeverCargo,Drážďany,2
+B0111,2026-10-08 04:13,SeverCargo,Drážďany,2
+B0112,2026-10-08 04:15,TransLib,Ostrava,2
+B0113,2026-10-08 04:23,TransLib,Praha,2
+B0114,2026-10-08 05:08,Kurýr Plus,Ostrava,2
+B0115,2026-10-08 05:13,Kurýr Plus,Praha,2
+B0116,2026-10-08 05:29,SeverCargo,Wrocław,2
+B0117,2026-10-08 06:05,SeverCargo,Hradec Králové,2
+B0118,2026-10-08 06:13,TransLib,Plzeň,2
+B0119,2026-10-08 06:21,SeverCargo,Praha,2
+B0120,2026-10-08 07:16,EuroBox,Brno,2
+B0121,2026-10-08 07:52,Kurýr Plus,Wrocław,2
+B0122,2026-10-08 07:57,SeverCargo,Plzeň,2
+B0123,2026-10-08 08:13,EuroBox,Drážďany,2
+B0124,2026-10-08 08:17,EuroBox,Ostrava,1
+B0125,2026-10-08 10:31,SeverCargo,Ostrava,2
+B0126,2026-10-08 11:54,EuroBox,Hradec Králové,1
+B0127,2026-10-08 12:02,EuroBox,Praha,2
+B0128,2026-10-08 13:10,EuroBox,Wrocław,2
+B0129,2026-10-08 13:29,EuroBox,Ostrava,2
+B0130,2026-10-08 14:31,Kurýr Plus,Plzeň,1
+B0131,2026-10-08 16:02,TransLib,Ostrava,2
+B0132,2026-10-08 17:14,SeverCargo,Drážďany,2
+B0133,2026-10-08 17:41,TransLib,Praha,2
+B0134,2026-10-08 18:06,TransLib,Plzeň,2
+B0135,2026-10-08 19:47,SeverCargo,Praha,2
+B0136,2026-10-08 20:06,Kurýr Plus,Plzeň,2
+B0137,2026-10-08 20:34,TransLib,Wrocław,2
+B0138,2026-10-08 20:51,TransLib,Ostrava,2
+B0139,2026-10-08 22:06,EuroBox,Wrocław,2
+B0140,2026-10-08 22:18,TransLib,Praha,2
+B0141,2026-10-08 23:26,TransLib,Ostrava,1
+B0142,2026-10-08 23:59,TransLib,Brno,2
+B0143,2026-10-09 00:23,TransLib,Wrocław,2
+B0144,2026-10-09 00:51,EuroBox,Wrocław,1
+B0145,2026-10-09 01:11,TransLib,Wrocław,2
+B0146,2026-10-09 01:27,EuroBox,Plzeň,1
+B0147,2026-10-09 01:37,TransLib,Hradec Králové,2
+B0148,2026-10-09 01:51,SeverCargo,Praha,2
+B0149,2026-10-09 02:13,TransLib,Brno,2
+B0150,2026-10-09 03:47,SeverCargo,Drážďany,2
+B0151,2026-10-09 06:44,TransLib,Praha,2
+B0152,2026-10-09 06:45,TransLib,Drážďany,2
+B0153,2026-10-09 08:35,TransLib,Brno,1
+B0154,2026-10-09 09:14,Kurýr Plus,Hradec Králové,2
+B0155,2026-10-09 10:06,Kurýr Plus,Drážďany,2
+B0156,2026-10-09 12:12,Kurýr Plus,Wrocław,2
+B0157,2026-10-09 13:50,Kurýr Plus,Wrocław,2
+B0158,2026-10-09 14:06,TransLib,Brno,2
+B0159,2026-10-09 18:10,EuroBox,Praha,2
+B0160,2026-10-09 21:13,Kurýr Plus,Wrocław,2
+B0161,2026-10-09 21:14,SeverCargo,Ostrava,2
+B0162,2026-10-09 21:36,TransLib,Praha,2
+B0163,2026-10-09 21:40,SeverCargo,Plzeň,2
+B0164,2026-10-09 21:51,Kurýr Plus,Praha,2
+B0165,2026-10-09 21:52,TransLib,Hradec Králové,2
+B0166,2026-10-09 22:32,EuroBox,Wrocław,2
+B0167,2026-10-09 23:02,TransLib,Brno,2
+B0168,2026-10-09 23:11,Kurýr Plus,Drážďany,2
+B0169,2026-10-10 00:15,SeverCargo,Drážďany,1
+B0170,2026-10-10 00:22,EuroBox,Praha,2
+B0171,2026-10-10 01:05,TransLib,Praha,2
+B0172,2026-10-10 01:51,TransLib,Plzeň,2
+B0173,2026-10-10 02:14,EuroBox,Plzeň,2
+B0174,2026-10-10 03:27,EuroBox,Praha,2
+B0175,2026-10-10 03:44,TransLib,Brno,2
+B0176,2026-10-10 03:54,TransLib,Brno,2
+B0177,2026-10-10 04:00,TransLib,Wrocław,2
+B0178,2026-10-10 04:22,EuroBox,Hradec Králové,1
+B0179,2026-10-10 04:39,Kurýr Plus,Hradec Králové,2
+B0180,2026-10-10 04:41,TransLib,Wrocław,2
+B0181,2026-10-10 06:53,TransLib,Drážďany,2
+B0182,2026-10-10 06:55,EuroBox,Drážďany,2
+B0183,2026-10-10 09:31,Kurýr Plus,Wrocław,2
+B0184,2026-10-10 11:20,SeverCargo,Plzeň,2
+B0185,2026-10-10 13:08,TransLib,Drážďany,1
+B0186,2026-10-10 13:19,EuroBox,Drážďany,2
+B0187,2026-10-10 14:16,TransLib,Hradec Králové,2
+B0188,2026-10-10 14:20,Kurýr Plus,Brno,2
+B0189,2026-10-10 15:10,EuroBox,Brno,2
+B0190,2026-10-10 18:10,TransLib,Plzeň,1
+B0191,2026-10-10 18:30,TransLib,Drážďany,2
+B0192,2026-10-10 22:26,SeverCargo,Brno,1
+B0193,2026-10-10 22:42,Kurýr Plus,Drážďany,2
+B0194,2026-10-11 00:00,TransLib,Brno,2
+B0195,2026-10-11 00:10,TransLib,Drážďany,2
+B0196,2026-10-11 04:10,TransLib,Plzeň,2
+B0197,2026-10-11 04:18,Kurýr Plus,Praha,2
+B0198,2026-10-11 06:03,Kurýr Plus,Ostrava,1
+B0199,2026-10-11 06:19,EuroBox,Plzeň,2
+B0200,2026-10-11 08:39,TransLib,Brno,2
+B0201,2026-10-11 09:38,Kurýr Plus,Hradec Králové,2
+B0202,2026-10-11 11:11,Kurýr Plus,Hradec Králové,2
+B0203,2026-10-11 14:38,EuroBox,Drážďany,2
+B0204,2026-10-11 15:52,Kurýr Plus,Hradec Králové,2
+B0205,2026-10-11 22:36,SeverCargo,Brno,2
+B0206,2026-10-11 23:36,Kurýr Plus,Drážďany,2
+B0207,2026-10-11 23:47,SeverCargo,Plzeň,2
+B0208,2026-10-12 00:26,EuroBox,Wrocław,2
+B0209,2026-10-12 00:42,TransLib,Wrocław,2
+B0210,2026-10-12 00:50,EuroBox,Wrocław,2
+B0211,2026-10-12 01:10,Kurýr Plus,Hradec Králové,1
+B0212,2026-10-12 01:11,TransLib,Praha,1
+B0213,2026-10-12 01:27,TransLib,Plzeň,2
+B0214,2026-10-12 02:24,EuroBox,Praha,2
+B0215,2026-10-12 03:08,EuroBox,Praha,2
+B0216,2026-10-12 03:18,SeverCargo,Wrocław,2
+B0217,2026-10-12 03:26,SeverCargo,Wrocław,2
+B0218,2026-10-12 04:00,SeverCargo,Ostrava,2
+B0219,2026-10-12 04:52,TransLib,Praha,2
+B0220,2026-10-12 04:59,TransLib,Praha,2
+B0221,2026-10-12 05:36,TransLib,Hradec Králové,2
+B0222,2026-10-12 07:12,EuroBox,Praha,1
+B0223,2026-10-12 07:58,Kurýr Plus,Ostrava,2
+B0224,2026-10-12 08:20,EuroBox,Ostrava,2
+B0225,2026-10-12 09:54,Kurýr Plus,Wrocław,2
+B0226,2026-10-12 11:41,EuroBox,Plzeň,2
+B0227,2026-10-12 11:56,SeverCargo,Plzeň,2
+B0228,2026-10-12 12:12,Kurýr Plus,Brno,2
+B0229,2026-10-12 13:35,SeverCargo,Wrocław,2
+B0230,2026-10-12 14:28,TransLib,Brno,1
+B0231,2026-10-12 14:34,SeverCargo,Brno,2
+B0232,2026-10-12 14:54,TransLib,Praha,2
+B0233,2026-10-12 15:24,EuroBox,Hradec Králové,2
+B0234,2026-10-12 17:23,EuroBox,Brno,2
+B0235,2026-10-12 20:57,SeverCargo,Plzeň,2
+B0236,2026-10-12 21:34,EuroBox,Ostrava,2
+B0237,2026-10-12 21:40,EuroBox,Ostrava,1
+B0238,2026-10-12 21:54,SeverCargo,Praha,2
+B0239,2026-10-12 22:03,SeverCargo,Wrocław,2
+B0240,2026-10-12 22:15,SeverCargo,Praha,1
+B0241,2026-10-12 22:34,EuroBox,Praha,2
+B0242,2026-10-12 22:41,TransLib,Drážďany,1
+B0243,2026-10-12 22:41,SeverCargo,Praha,2
+B0244,2026-10-12 23:04,SeverCargo,Plzeň,2
+B0245,2026-10-12 23:56,TransLib,Drážďany,2
+B0246,2026-10-13 00:04,EuroBox,Drážďany,2
+B0247,2026-10-13 00:16,EuroBox,Wrocław,2
+B0248,2026-10-13 00:34,TransLib,Brno,2
+B0249,2026-10-13 00:38,TransLib,Brno,2
+B0250,2026-10-13 00:41,SeverCargo,Hradec Králové,2
+B0251,2026-10-13 00:53,TransLib,Praha,2
+B0252,2026-10-13 01:13,Kurýr Plus,Ostrava,2
+B0253,2026-10-13 01:19,EuroBox,Hradec Králové,1
+B0254,2026-10-13 01:55,EuroBox,Plzeň,1
+B0255,2026-10-13 02:17,SeverCargo,Drážďany,2
+B0256,2026-10-13 03:31,EuroBox,Praha,2
+B0257,2026-10-13 03:41,TransLib,Wrocław,1
+B0258,2026-10-13 04:02,EuroBox,Plzeň,2
+B0259,2026-10-13 04:40,EuroBox,Drážďany,2
+B0260,2026-10-13 05:16,TransLib,Brno,2
+B0261,2026-10-13 06:12,SeverCargo,Hradec Králové,2
+B0262,2026-10-13 07:17,Kurýr Plus,Wrocław,2
+B0263,2026-10-13 07:43,Kurýr Plus,Hradec Králové,1
+B0264,2026-10-13 07:49,EuroBox,Drážďany,2
+B0265,2026-10-13 07:52,SeverCargo,Wrocław,2
+B0266,2026-10-13 08:17,TransLib,Wrocław,2
+B0267,2026-10-13 10:10,TransLib,Drážďany,2
+B0268,2026-10-13 10:26,TransLib,Ostrava,2
+B0269,2026-10-13 11:20,EuroBox,Wrocław,2
+B0270,2026-10-13 11:52,Kurýr Plus,Drážďany,2
+B0271,2026-10-13 15:03,TransLib,Praha,2
+B0272,2026-10-13 17:22,SeverCargo,Wrocław,2
+B0273,2026-10-13 17:44,EuroBox,Praha,2
+B0274,2026-10-13 17:50,TransLib,Hradec Králové,1
+B0275,2026-10-13 17:53,EuroBox,Drážďany,2
+B0276,2026-10-13 19:49,SeverCargo,Wrocław,2
+B0277,2026-10-13 20:46,TransLib,Drážďany,2
+B0278,2026-10-13 21:08,Kurýr Plus,Wrocław,1
+B0279,2026-10-14 00:46,SeverCargo,Drážďany,2
+B0280,2026-10-14 01:25,EuroBox,Praha,2
+B0281,2026-10-14 01:44,TransLib,Drážďany,1
+B0282,2026-10-14 02:09,SeverCargo,Hradec Králové,2
+B0283,2026-10-14 02:44,TransLib,Drážďany,2
+B0284,2026-10-14 02:50,EuroBox,Drážďany,2
+B0285,2026-10-14 03:03,TransLib,Praha,2
+B0286,2026-10-14 03:18,SeverCargo,Plzeň,2
+B0287,2026-10-14 03:21,TransLib,Wrocław,1
+B0288,2026-10-14 04:15,SeverCargo,Brno,2
+B0289,2026-10-14 05:23,TransLib,Brno,2
+B0290,2026-10-14 05:40,EuroBox,Drážďany,2
+B0291,2026-10-14 06:04,SeverCargo,Brno,1
+B0292,2026-10-14 06:24,SeverCargo,Brno,1
+B0293,2026-10-14 06:30,EuroBox,Plzeň,2
+B0294,2026-10-14 07:32,SeverCargo,Drážďany,2
+B0295,2026-10-14 08:46,SeverCargo,Brno,2
+B0296,2026-10-14 09:31,Kurýr Plus,Hradec Králové,2
+B0297,2026-10-14 10:15,SeverCargo,Hradec Králové,1
+B0298,2026-10-14 10:26,TransLib,Ostrava,2
+B0299,2026-10-14 11:14,SeverCargo,Wrocław,2
+B0300,2026-10-14 11:47,SeverCargo,Hradec Králové,2
+B0301,2026-10-14 12:53,TransLib,Brno,2
+B0302,2026-10-14 13:34,TransLib,Praha,2
+B0303,2026-10-14 13:49,SeverCargo,Praha,2
+B0304,2026-10-14 14:03,TransLib,Drážďany,1
+B0305,2026-10-14 14:17,TransLib,Ostrava,2
+B0306,2026-10-14 14:57,TransLib,Drážďany,2
+B0307,2026-10-14 15:46,Kurýr Plus,Wrocław,2
+B0308,2026-10-14 16:36,TransLib,Drážďany,2
+B0309,2026-10-14 17:35,SeverCargo,Hradec Králové,2
+B0310,2026-10-14 19:02,Kurýr Plus,Wrocław,2
+B0311,2026-10-14 19:29,Kurýr Plus,Brno,2
+B0312,2026-10-14 19:44,EuroBox,Wrocław,2
+B0313,2026-10-14 22:14,TransLib,Drážďany,1
+B0314,2026-10-14 22:52,TransLib,Drážďany,2
+B0315,2026-10-14 23:41,Kurýr Plus,Ostrava,2
+B0316,2026-10-15 00:46,Kurýr Plus,Drážďany,2
+B0317,2026-10-15 01:15,SeverCargo,Ostrava,1
+B0318,2026-10-15 01:32,TransLib,Hradec Králové,2
+B0319,2026-10-15 01:52,TransLib,Hradec Králové,2
+B0320,2026-10-15 02:13,Kurýr Plus,Plzeň,2
+B0321,2026-10-15 02:14,Kurýr Plus,Drážďany,2
+B0322,2026-10-15 02:21,EuroBox,Brno,2
+B0323,2026-10-15 02:22,EuroBox,Plzeň,2
+B0324,2026-10-15 02:23,SeverCargo,Drážďany,2
+B0325,2026-10-15 03:17,EuroBox,Brno,2
+B0326,2026-10-15 03:53,TransLib,Wrocław,2
+B0327,2026-10-15 03:57,SeverCargo,Hradec Králové,2
+B0328,2026-10-15 04:08,EuroBox,Praha,2
+B0329,2026-10-15 05:09,EuroBox,Ostrava,2
+B0330,2026-10-15 05:23,TransLib,Plzeň,2
+B0331,2026-10-15 06:41,SeverCargo,Brno,2
+B0332,2026-10-15 06:56,EuroBox,Brno,2
+B0333,2026-10-15 07:11,SeverCargo,Hradec Králové,2
+B0334,2026-10-15 08:24,TransLib,Praha,2
+B0335,2026-10-15 09:15,TransLib,Brno,2
+B0336,2026-10-15 09:30,Kurýr Plus,Wrocław,2
+B0337,2026-10-15 09:55,SeverCargo,Praha,2
+B0338,2026-10-15 12:48,Kurýr Plus,Drážďany,2
+B0339,2026-10-15 12:51,SeverCargo,Praha,2
+B0340,2026-10-15 12:52,Kurýr Plus,Hradec Králové,2
+B0341,2026-10-15 14:44,EuroBox,Drážďany,2
+B0342,2026-10-15 15:19,TransLib,Wrocław,2
+B0343,2026-10-15 17:06,TransLib,Drážďany,1
+B0344,2026-10-15 19:47,EuroBox,Brno,2
+B0345,2026-10-15 20:35,EuroBox,Ostrava,2
+B0346,2026-10-15 21:05,TransLib,Drážďany,2
+B0347,2026-10-15 21:06,SeverCargo,Hradec Králové,2
+B0348,2026-10-15 22:02,TransLib,Ostrava,2
+B0349,2026-10-15 22:09,EuroBox,Hradec Králové,2
+B0350,2026-10-15 22:13,SeverCargo,Drážďany,2
+B0351,2026-10-15 23:02,Kurýr Plus,Drážďany,2
+B0352,2026-10-15 23:28,SeverCargo,Brno,2
+B0353,2026-10-16 01:04,TransLib,Ostrava,2
+B0354,2026-10-16 01:13,Kurýr Plus,Drážďany,2
+B0355,2026-10-16 01:18,TransLib,Brno,2
+B0356,2026-10-16 01:48,Kurýr Plus,Plzeň,1
+B0357,2026-10-16 02:07,Kurýr Plus,Wrocław,2
+B0358,2026-10-16 02:22,SeverCargo,Praha,2
+B0359,2026-10-16 03:09,TransLib,Praha,2
+B0360,2026-10-16 03:29,Kurýr Plus,Wrocław,2
+B0361,2026-10-16 03:42,SeverCargo,Hradec Králové,2
+B0362,2026-10-16 03:54,SeverCargo,Brno,2
+B0363,2026-10-16 04:08,EuroBox,Praha,2
+B0364,2026-10-16 04:45,TransLib,Brno,2
+B0365,2026-10-16 05:08,Kurýr Plus,Wrocław,2
+B0366,2026-10-16 06:25,Kurýr Plus,Ostrava,1
+B0367,2026-10-16 06:57,SeverCargo,Brno,2
+B0368,2026-10-16 07:46,SeverCargo,Drážďany,2
+B0369,2026-10-16 08:14,TransLib,Drážďany,2
+B0370,2026-10-16 08:25,EuroBox,Plzeň,2
+B0371,2026-10-16 08:41,TransLib,Plzeň,2
+B0372,2026-10-16 08:51,EuroBox,Wrocław,2
+B0373,2026-10-16 09:03,TransLib,Hradec Králové,2
+B0374,2026-10-16 10:07,TransLib,Praha,2
+B0375,2026-10-16 11:13,SeverCargo,Praha,2
+B0376,2026-10-16 11:24,EuroBox,Hradec Králové,2
+B0377,2026-10-16 12:09,TransLib,Hradec Králové,2
+B0378,2026-10-16 15:50,SeverCargo,Drážďany,2
+B0379,2026-10-16 16:18,Kurýr Plus,Brno,1
+B0380,2026-10-16 16:32,EuroBox,Hradec Králové,2
+B0381,2026-10-16 17:55,SeverCargo,Wrocław,2
+B0382,2026-10-16 20:06,TransLib,Hradec Králové,2
+B0383,2026-10-16 20:15,TransLib,Wrocław,2
+B0384,2026-10-16 21:37,Kurýr Plus,Hradec Králové,2
+B0385,2026-10-16 21:51,SeverCargo,Ostrava,2
+B0386,2026-10-16 22:50,TransLib,Drážďany,2
+B0387,2026-10-16 23:53,SeverCargo,Plzeň,1
+B0388,2026-10-17 01:33,TransLib,Plzeň,2
+B0389,2026-10-17 02:01,Kurýr Plus,Ostrava,2
+B0390,2026-10-17 02:57,TransLib,Drážďany,2
+B0391,2026-10-17 03:46,SeverCargo,Plzeň,2
+B0392,2026-10-17 03:50,TransLib,Drážďany,2
+B0393,2026-10-17 04:40,TransLib,Praha,2
+B0394,2026-10-17 04:59,TransLib,Plzeň,2
+B0395,2026-10-17 05:20,SeverCargo,Brno,2
+B0396,2026-10-17 05:40,EuroBox,Brno,2
+B0397,2026-10-17 05:52,Kurýr Plus,Drážďany,2
+B0398,2026-10-17 08:00,SeverCargo,Drážďany,2
+B0399,2026-10-17 08:06,SeverCargo,Plzeň,2
+B0400,2026-10-17 08:36,TransLib,Wrocław,2
+B0401,2026-10-17 09:12,SeverCargo,Ostrava,2
+B0402,2026-10-17 09:50,TransLib,Wrocław,2
+B0403,2026-10-17 11:37,EuroBox,Brno,2
+B0404,2026-10-17 12:13,TransLib,Brno,1
+B0405,2026-10-17 14:37,SeverCargo,Drážďany,2
+B0406,2026-10-17 15:34,SeverCargo,Hradec Králové,2
+B0407,2026-10-17 18:46,Kurýr Plus,Praha,1
+B0408,2026-10-17 19:28,TransLib,Hradec Králové,2
+B0409,2026-10-17 21:24,SeverCargo,Drážďany,1
+B0410,2026-10-17 23:01,TransLib,Drážďany,2
+B0411,2026-10-18 00:28,Kurýr Plus,Ostrava,2
+B0412,2026-10-18 01:40,TransLib,Praha,2
+B0413,2026-10-18 02:17,EuroBox,Praha,2
+B0414,2026-10-18 02:52,TransLib,Ostrava,1
+B0415,2026-10-18 03:51,SeverCargo,Ostrava,2
+B0416,2026-10-18 05:20,Kurýr Plus,Praha,1
+B0417,2026-10-18 05:45,TransLib,Plzeň,2
+B0418,2026-10-18 06:42,TransLib,Drážďany,2
+B0419,2026-10-18 07:44,EuroBox,Wrocław,2
+B0420,2026-10-18 08:40,TransLib,Hradec Králové,2
+B0421,2026-10-18 09:00,TransLib,Plzeň,2
+B0422,2026-10-18 11:41,TransLib,Drážďany,2
+B0423,2026-10-18 14:35,SeverCargo,Ostrava,2
+B0424,2026-10-18 15:57,TransLib,Praha,2
+B0425,2026-10-18 17:01,SeverCargo,Drážďany,2
+B0426,2026-10-18 17:38,EuroBox,Praha,1
+B0427,2026-10-18 21:34,SeverCargo,Ostrava,2
+B0428,2026-10-18 23:01,TransLib,Ostrava,2
+B0429,2026-10-18 23:43,Kurýr Plus,Praha,1
+B0430,2026-10-19 00:33,Kurýr Plus,Plzeň,2
+B0431,2026-10-19 00:34,Kurýr Plus,Hradec Králové,1
+B0432,2026-10-19 01:07,TransLib,Wrocław,2
+B0433,2026-10-19 01:09,TransLib,Ostrava,1
+B0434,2026-10-19 01:22,TransLib,Plzeň,2
+B0435,2026-10-19 02:33,TransLib,Ostrava,2
+B0436,2026-10-19 03:10,TransLib,Plzeň,2
+B0437,2026-10-19 04:01,SeverCargo,Drážďany,2
+B0438,2026-10-19 04:13,SeverCargo,Drážďany,2
+B0439,2026-10-19 05:25,Kurýr Plus,Wrocław,2
+B0440,2026-10-19 06:32,SeverCargo,Plzeň,1
+B0441,2026-10-19 06:58,TransLib,Drážďany,2
+B0442,2026-10-19 07:01,TransLib,Ostrava,1
+B0443,2026-10-19 07:26,TransLib,Hradec Králové,2
+B0444,2026-10-19 07:52,EuroBox,Brno,2
+B0445,2026-10-19 10:08,Kurýr Plus,Drážďany,2
+B0446,2026-10-19 10:29,TransLib,Hradec Králové,2
+B0447,2026-10-19 11:58,EuroBox,Wrocław,2
+B0448,2026-10-19 12:04,TransLib,Drážďany,2
+B0449,2026-10-19 12:23,EuroBox,Wrocław,2
+B0450,2026-10-19 12:33,SeverCargo,Brno,2
+B0451,2026-10-19 13:27,SeverCargo,Praha,2
+B0452,2026-10-19 14:24,SeverCargo,Plzeň,1
+B0453,2026-10-19 15:46,SeverCargo,Ostrava,2
+B0454,2026-10-19 16:50,EuroBox,Brno,2
+B0455,2026-10-19 18:05,TransLib,Ostrava,2
+B0456,2026-10-19 18:32,SeverCargo,Hradec Králové,2
+B0457,2026-10-19 19:16,Kurýr Plus,Drážďany,2
+B0458,2026-10-19 19:38,EuroBox,Wrocław,2
+B0459,2026-10-19 19:38,TransLib,Praha,2
+B0460,2026-10-19 19:47,Kurýr Plus,Drážďany,2
+B0461,2026-10-19 20:05,TransLib,Ostrava,2
+B0462,2026-10-19 21:00,EuroBox,Praha,1
+B0463,2026-10-19 21:05,SeverCargo,Drážďany,1
+B0464,2026-10-19 21:43,TransLib,Drážďany,2
+B0465,2026-10-19 21:54,TransLib,Praha,2
+B0466,2026-10-19 23:01,TransLib,Hradec Králové,2
+B0467,2026-10-19 23:11,TransLib,Ostrava,2
+B0468,2026-10-19 23:37,TransLib,Brno,2
+B0469,2026-10-20 00:48,Kurýr Plus,Brno,2
+B0470,2026-10-20 00:54,TransLib,Praha,2
+B0471,2026-10-20 01:07,TransLib,Ostrava,2
+B0472,2026-10-20 01:22,Kurýr Plus,Brno,2
+B0473,2026-10-20 02:20,EuroBox,Brno,2
+B0474,2026-10-20 03:13,TransLib,Plzeň,1
+B0475,2026-10-20 03:23,TransLib,Brno,2
+B0476,2026-10-20 03:48,SeverCargo,Ostrava,2
+B0477,2026-10-20 03:57,TransLib,Praha,2
+B0478,2026-10-20 04:25,TransLib,Brno,2
+B0479,2026-10-20 04:33,TransLib,Plzeň,2
+B0480,2026-10-20 04:40,TransLib,Brno,2
+B0481,2026-10-20 04:53,EuroBox,Wrocław,2
+B0482,2026-10-20 05:02,SeverCargo,Wrocław,1
+B0483,2026-10-20 05:07,SeverCargo,Plzeň,2
+B0484,2026-10-20 05:12,EuroBox,Plzeň,2
+B0485,2026-10-20 05:30,TransLib,Hradec Králové,2
+B0486,2026-10-20 05:33,EuroBox,Wrocław,2
+B0487,2026-10-20 05:40,SeverCargo,Wrocław,1
+B0488,2026-10-20 05:55,TransLib,Hradec Králové,2
+B0489,2026-10-20 05:59,TransLib,Drážďany,2
+B0490,2026-10-20 07:25,TransLib,Brno,2
+B0491,2026-10-20 07:39,TransLib,Drážďany,2
+B0492,2026-10-20 09:07,Kurýr Plus,Wrocław,2
+B0493,2026-10-20 09:24,EuroBox,Hradec Králové,2
+B0494,2026-10-20 10:07,SeverCargo,Hradec Králové,2
+B0495,2026-10-20 11:16,Kurýr Plus,Plzeň,2
+B0496,2026-10-20 11:51,Kurýr Plus,Wrocław,1
+B0497,2026-10-20 11:52,EuroBox,Plzeň,2
+B0498,2026-10-20 13:47,TransLib,Praha,2
+B0499,2026-10-20 14:19,TransLib,Hradec Králové,2
+B0500,2026-10-20 14:41,TransLib,Praha,2
+B0501,2026-10-20 15:24,EuroBox,Ostrava,2
+B0502,2026-10-20 16:02,Kurýr Plus,Drážďany,1
+B0503,2026-10-20 16:08,Kurýr Plus,Praha,2
+B0504,2026-10-20 18:22,TransLib,Drážďany,2
+B0505,2026-10-20 18:40,SeverCargo,Brno,2
+B0506,2026-10-20 19:43,EuroBox,Hradec Králové,2
+B0507,2026-10-20 20:46,EuroBox,Plzeň,2
+B0508,2026-10-20 21:24,TransLib,Wrocław,2
+B0509,2026-10-20 22:12,SeverCargo,Praha,1
+B0510,2026-10-20 23:39,SeverCargo,Ostrava,2
+B0511,2026-10-20 23:54,EuroBox,Wrocław,1
+B0512,2026-10-21 00:33,SeverCargo,Plzeň,2
+B0513,2026-10-21 00:45,TransLib,Drážďany,2
+B0514,2026-10-21 01:06,TransLib,Ostrava,2
+B0515,2026-10-21 02:05,SeverCargo,Plzeň,2
+B0516,2026-10-21 02:25,Kurýr Plus,Ostrava,1
+B0517,2026-10-21 02:40,EuroBox,Wrocław,1
+B0518,2026-10-21 02:43,TransLib,Wrocław,2
+B0519,2026-10-21 03:07,TransLib,Plzeň,2
+B0520,2026-10-21 04:01,EuroBox,Plzeň,2
+B0521,2026-10-21 04:02,SeverCargo,Plzeň,2
+B0522,2026-10-21 04:06,SeverCargo,Plzeň,2
+B0523,2026-10-21 04:24,TransLib,Ostrava,2
+B0524,2026-10-21 04:49,EuroBox,Drážďany,1
+B0525,2026-10-21 04:54,SeverCargo,Wrocław,2
+B0526,2026-10-21 05:13,TransLib,Brno,2
+B0527,2026-10-21 05:56,SeverCargo,Brno,2
+B0528,2026-10-21 06:20,SeverCargo,Plzeň,2
+B0529,2026-10-21 06:24,TransLib,Drážďany,2
+B0530,2026-10-21 06:27,SeverCargo,Wrocław,2
+B0531,2026-10-21 06:30,Kurýr Plus,Hradec Králové,2
+B0532,2026-10-21 08:20,TransLib,Plzeň,2
+B0533,2026-10-21 08:53,SeverCargo,Wrocław,2
+B0534,2026-10-21 09:02,Kurýr Plus,Praha,2
+B0535,2026-10-21 09:19,SeverCargo,Praha,2
+B0536,2026-10-21 09:44,SeverCargo,Ostrava,1
+B0537,2026-10-21 09:56,Kurýr Plus,Hradec Králové,2
+B0538,2026-10-21 10:30,TransLib,Praha,2
+B0539,2026-10-21 11:53,EuroBox,Praha,2
+B0540,2026-10-21 13:16,TransLib,Hradec Králové,2
+B0541,2026-10-21 14:01,TransLib,Brno,2
+B0542,2026-10-21 15:48,SeverCargo,Ostrava,2
+B0543,2026-10-21 15:54,TransLib,Hradec Králové,2
+B0544,2026-10-21 16:58,SeverCargo,Ostrava,2
+B0545,2026-10-21 17:12,Kurýr Plus,Hradec Králové,2
+B0546,2026-10-21 18:18,EuroBox,Ostrava,2
+B0547,2026-10-21 19:30,Kurýr Plus,Ostrava,2
+B0548,2026-10-21 20:29,TransLib,Praha,2
+B0549,2026-10-21 20:36,EuroBox,Ostrava,2
+B0550,2026-10-21 23:42,SeverCargo,Wrocław,2
+B0551,2026-10-22 00:36,EuroBox,Praha,2
+B0552,2026-10-22 00:39,SeverCargo,Hradec Králové,2
+B0553,2026-10-22 00:59,EuroBox,Drážďany,2
+B0554,2026-10-22 01:02,SeverCargo,Drážďany,2
+B0555,2026-10-22 01:30,SeverCargo,Brno,2
+B0556,2026-10-22 01:31,TransLib,Praha,2
+B0557,2026-10-22 01:31,TransLib,Praha,2
+B0558,2026-10-22 01:32,TransLib,Wrocław,1
+B0559,2026-10-22 01:33,SeverCargo,Plzeň,1
+B0560,2026-10-22 02:03,SeverCargo,Ostrava,2
+B0561,2026-10-22 02:22,TransLib,Drážďany,2
+B0562,2026-10-22 02:40,Kurýr Plus,Ostrava,2
+B0563,2026-10-22 03:18,Kurýr Plus,Brno,1
+B0564,2026-10-22 03:47,TransLib,Plzeň,1
+B0565,2026-10-22 04:29,SeverCargo,Ostrava,2
+B0566,2026-10-22 04:44,EuroBox,Ostrava,2
+B0567,2026-10-22 05:33,Kurýr Plus,Hradec Králové,2
+B0568,2026-10-22 05:51,EuroBox,Hradec Králové,2
+B0569,2026-10-22 06:02,TransLib,Praha,2
+B0570,2026-10-22 06:15,SeverCargo,Hradec Králové,1
+B0571,2026-10-22 06:20,SeverCargo,Hradec Králové,2
+B0572,2026-10-22 06:54,EuroBox,Praha,2
+B0573,2026-10-22 07:14,TransLib,Drážďany,2
+B0574,2026-10-22 07:19,TransLib,Brno,2
+B0575,2026-10-22 09:59,Kurýr Plus,Hradec Králové,2
+B0576,2026-10-22 10:46,SeverCargo,Wrocław,2
+B0577,2026-10-22 12:49,TransLib,Drážďany,1
+B0578,2026-10-22 13:28,TransLib,Wrocław,2
+B0579,2026-10-22 13:57,EuroBox,Hradec Králové,1
+B0580,2026-10-22 14:25,SeverCargo,Brno,2
+B0581,2026-10-22 14:37,TransLib,Praha,2
+B0582,2026-10-22 15:03,TransLib,Praha,2
+B0583,2026-10-22 15:26,TransLib,Ostrava,2
+B0584,2026-10-22 16:43,SeverCargo,Plzeň,2
+B0585,2026-10-22 16:58,EuroBox,Drážďany,2
+B0586,2026-10-22 17:53,TransLib,Brno,2
+B0587,2026-10-22 18:33,SeverCargo,Hradec Králové,2
+B0588,2026-10-22 18:58,Kurýr Plus,Plzeň,2
+B0589,2026-10-22 19:23,Kurýr Plus,Drážďany,2
+B0590,2026-10-22 20:42,TransLib,Hradec Králové,2
+B0591,2026-10-22 21:00,Kurýr Plus,Drážďany,2
+B0592,2026-10-22 21:37,TransLib,Ostrava,2
+B0593,2026-10-22 21:49,EuroBox,Hradec Králové,2
+B0594,2026-10-22 21:51,EuroBox,Ostrava,2
+B0595,2026-10-22 23:27,SeverCargo,Plzeň,2
+B0596,2026-10-22 23:30,SeverCargo,Brno,2
+B0597,2026-10-23 02:40,TransLib,Brno,2
+B0598,2026-10-23 02:41,TransLib,Brno,2
+B0599,2026-10-23 03:11,SeverCargo,Praha,2
+B0600,2026-10-23 03:28,TransLib,Wrocław,1
+B0601,2026-10-23 03:30,SeverCargo,Praha,1
+B0602,2026-10-23 03:52,EuroBox,Brno,2
+B0603,2026-10-23 04:04,SeverCargo,Wrocław,2
+B0604,2026-10-23 05:05,EuroBox,Praha,2
+B0605,2026-10-23 05:09,TransLib,Brno,1
+B0606,2026-10-23 05:12,TransLib,Brno,2
+B0607,2026-10-23 05:24,TransLib,Ostrava,2
+B0608,2026-10-23 06:37,TransLib,Wrocław,2
+B0609,2026-10-23 07:04,SeverCargo,Brno,2
+B0610,2026-10-23 07:10,TransLib,Ostrava,2
+B0611,2026-10-23 07:57,TransLib,Brno,2
+B0612,2026-10-23 10:28,SeverCargo,Praha,2
+B0613,2026-10-23 10:43,TransLib,Ostrava,2
+B0614,2026-10-23 11:00,Kurýr Plus,Hradec Králové,1
+B0615,2026-10-23 12:25,TransLib,Hradec Králové,2
+B0616,2026-10-23 13:25,SeverCargo,Wrocław,2
+B0617,2026-10-23 13:48,SeverCargo,Ostrava,2
+B0618,2026-10-23 13:52,TransLib,Ostrava,2
+B0619,2026-10-23 14:50,EuroBox,Ostrava,2
+B0620,2026-10-23 16:55,TransLib,Praha,2
+B0621,2026-10-23 17:37,TransLib,Plzeň,2
+B0622,2026-10-23 18:07,SeverCargo,Brno,2
+B0623,2026-10-23 18:41,TransLib,Ostrava,2
+B0624,2026-10-23 19:35,TransLib,Hradec Králové,2
+B0625,2026-10-23 23:12,TransLib,Ostrava,2
+B0626,2026-10-23 23:28,TransLib,Drážďany,2
+B0627,2026-10-24 00:30,EuroBox,Wrocław,2
+B0628,2026-10-24 00:51,TransLib,Praha,1
+B0629,2026-10-24 01:17,EuroBox,Brno,2
+B0630,2026-10-24 02:53,EuroBox,Praha,2
+B0631,2026-10-24 03:19,SeverCargo,Hradec Králové,2
+B0632,2026-10-24 03:33,SeverCargo,Wrocław,2
+B0633,2026-10-24 04:13,SeverCargo,Brno,2
+B0634,2026-10-24 05:53,TransLib,Praha,2
+B0635,2026-10-24 06:02,EuroBox,Ostrava,2
+B0636,2026-10-24 06:50,SeverCargo,Hradec Králové,1
+B0637,2026-10-24 07:00,SeverCargo,Ostrava,2
+B0638,2026-10-24 08:43,TransLib,Hradec Králové,2
+B0639,2026-10-24 13:45,SeverCargo,Wrocław,1
+B0640,2026-10-24 13:45,TransLib,Wrocław,2
+B0641,2026-10-24 14:56,TransLib,Brno,2
+B0642,2026-10-24 15:00,TransLib,Drážďany,2
+B0643,2026-10-24 18:15,Kurýr Plus,Hradec Králové,2
+B0644,2026-10-24 19:42,Kurýr Plus,Drážďany,2
+B0645,2026-10-24 20:26,SeverCargo,Drážďany,2
+B0646,2026-10-24 21:21,TransLib,Drážďany,1
+B0647,2026-10-25 00:16,EuroBox,Ostrava,2
+B0648,2026-10-25 02:14,EuroBox,Hradec Králové,2
+B0649,2026-10-25 03:28,SeverCargo,Ostrava,2
+B0650,2026-10-25 05:05,Kurýr Plus,Drážďany,2
+B0651,2026-10-25 05:21,TransLib,Drážďany,1
+B0652,2026-10-25 05:45,Kurýr Plus,Wrocław,2
+B0653,2026-10-25 06:03,EuroBox,Plzeň,2
+B0654,2026-10-25 07:20,Kurýr Plus,Brno,2
+B0655,2026-10-25 07:30,EuroBox,Ostrava,2
+B0656,2026-10-25 08:25,TransLib,Drážďany,2
+B0657,2026-10-25 08:41,SeverCargo,Drážďany,1
+B0658,2026-10-25 20:24,TransLib,Brno,2
+B0659,2026-10-25 20:44,SeverCargo,Plzeň,2
+B0660,2026-10-25 21:06,SeverCargo,Praha,2
+B0661,2026-10-25 21:21,SeverCargo,Praha,2
+B0662,2026-10-25 22:23,Kurýr Plus,Brno,2
+B0663,2026-10-26 00:04,Kurýr Plus,Brno,2
+B0664,2026-10-26 00:09,TransLib,Ostrava,2
+B0665,2026-10-26 00:12,TransLib,Brno,2
+B0666,2026-10-26 00:21,SeverCargo,Praha,2
+B0667,2026-10-26 00:26,Kurýr Plus,Brno,2
+B0668,2026-10-26 00:31,EuroBox,Drážďany,2
+B0669,2026-10-26 00:52,TransLib,Ostrava,2
+B0670,2026-10-26 00:57,SeverCargo,Brno,2
+B0671,2026-10-26 01:03,EuroBox,Ostrava,2
+B0672,2026-10-26 01:26,TransLib,Praha,2
+B0673,2026-10-26 01:35,SeverCargo,Brno,1
+B0674,2026-10-26 02:01,TransLib,Plzeň,2
+B0675,2026-10-26 02:03,TransLib,Praha,2
+B0676,2026-10-26 02:34,TransLib,Wrocław,2
+B0677,2026-10-26 02:58,TransLib,Praha,2
+B0678,2026-10-26 03:05,TransLib,Drážďany,2
+B0679,2026-10-26 03:08,TransLib,Plzeň,2
+B0680,2026-10-26 03:11,Kurýr Plus,Praha,1
+B0681,2026-10-26 03:37,EuroBox,Brno,2
+B0682,2026-10-26 04:53,SeverCargo,Ostrava,1
+B0683,2026-10-26 05:13,TransLib,Hradec Králové,2
+B0684,2026-10-26 05:49,EuroBox,Brno,2
+B0685,2026-10-26 05:53,SeverCargo,Drážďany,2
+B0686,2026-10-26 06:34,SeverCargo,Plzeň,2
+B0687,2026-10-26 06:53,TransLib,Brno,2
+B0688,2026-10-26 07:31,TransLib,Praha,2
+B0689,2026-10-26 08:04,SeverCargo,Wrocław,2
+B0690,2026-10-26 10:22,SeverCargo,Wrocław,2
+B0691,2026-10-26 10:34,EuroBox,Brno,2
+B0692,2026-10-26 10:37,SeverCargo,Hradec Králové,2
+B0693,2026-10-26 11:43,SeverCargo,Praha,2
+B0694,2026-10-26 12:07,TransLib,Wrocław,2
+B0695,2026-10-26 13:21,EuroBox,Praha,2
+B0696,2026-10-26 14:48,TransLib,Drážďany,2
+B0697,2026-10-26 15:15,EuroBox,Plzeň,1
+B0698,2026-10-26 15:30,TransLib,Plzeň,2
+B0699,2026-10-26 15:57,TransLib,Plzeň,2
+B0700,2026-10-26 16:20,TransLib,Ostrava,2
+B0701,2026-10-26 17:36,TransLib,Praha,2
+B0702,2026-10-26 17:53,TransLib,Hradec Králové,2
+B0703,2026-10-26 18:49,TransLib,Drážďany,1
+B0704,2026-10-26 18:54,SeverCargo,Plzeň,2
+B0705,2026-10-26 19:21,TransLib,Brno,2
+B0706,2026-10-26 20:13,SeverCargo,Brno,2
+B0707,2026-10-26 21:34,Kurýr Plus,Praha,2
+B0708,2026-10-26 22:31,EuroBox,Brno,2
+B0709,2026-10-26 22:38,SeverCargo,Plzeň,2
+B0710,2026-10-26 23:31,TransLib,Praha,1
+B0711,2026-10-27 00:06,Kurýr Plus,Ostrava,2
+B0712,2026-10-27 01:01,TransLib,Drážďany,2
+B0713,2026-10-27 01:36,Kurýr Plus,Brno,2
+B0714,2026-10-27 03:31,SeverCargo,Hradec Králové,2
+B0715,2026-10-27 03:35,TransLib,Hradec Králové,2
+B0716,2026-10-27 03:38,TransLib,Ostrava,2
+B0717,2026-10-27 03:56,SeverCargo,Praha,1
+B0718,2026-10-27 04:09,SeverCargo,Ostrava,2
+B0719,2026-10-27 04:36,SeverCargo,Praha,2
+B0720,2026-10-27 05:18,TransLib,Ostrava,2
+B0721,2026-10-27 05:56,SeverCargo,Drážďany,2
+B0722,2026-10-27 07:18,TransLib,Plzeň,1
+B0723,2026-10-27 07:30,EuroBox,Wrocław,2
+B0724,2026-10-27 08:08,SeverCargo,Praha,2
+B0725,2026-10-27 09:47,SeverCargo,Wrocław,2
+B0726,2026-10-27 16:16,TransLib,Drážďany,1
+B0727,2026-10-27 16:52,SeverCargo,Plzeň,2
+B0728,2026-10-27 18:38,TransLib,Hradec Králové,2
+B0729,2026-10-27 19:11,SeverCargo,Plzeň,2
+B0730,2026-10-27 20:29,EuroBox,Hradec Králové,1
+B0731,2026-10-27 20:35,TransLib,Hradec Králové,1
+B0732,2026-10-27 21:31,SeverCargo,Drážďany,1
+B0733,2026-10-27 21:57,Kurýr Plus,Wrocław,1
+B0734,2026-10-27 22:08,SeverCargo,Ostrava,2
+B0735,2026-10-27 22:11,EuroBox,Plzeň,2
+B0736,2026-10-27 23:03,TransLib,Ostrava,2
+B0737,2026-10-27 23:04,TransLib,Brno,2
+B0738,2026-10-27 23:17,SeverCargo,Wrocław,2
+B0739,2026-10-28 00:01,SeverCargo,Wrocław,2
+B0740,2026-10-28 00:07,TransLib,Wrocław,2
+B0741,2026-10-28 00:12,SeverCargo,Wrocław,2
+B0742,2026-10-28 01:07,TransLib,Hradec Králové,2
+B0743,2026-10-28 01:15,TransLib,Ostrava,1
+B0744,2026-10-28 01:46,EuroBox,Ostrava,2
+B0745,2026-10-28 01:49,EuroBox,Ostrava,2
+B0746,2026-10-28 01:52,Kurýr Plus,Brno,2
+B0747,2026-10-28 02:28,Kurýr Plus,Drážďany,2
+B0748,2026-10-28 02:47,EuroBox,Wrocław,2
+B0749,2026-10-28 02:50,EuroBox,Ostrava,2
+B0750,2026-10-28 03:03,EuroBox,Plzeň,2
+B0751,2026-10-28 03:05,SeverCargo,Ostrava,2
+B0752,2026-10-28 03:08,TransLib,Drážďany,1
+B0753,2026-10-28 05:07,EuroBox,Praha,2
+B0754,2026-10-28 05:26,TransLib,Ostrava,1
+B0755,2026-10-28 05:36,TransLib,Plzeň,1
+B0756,2026-10-28 05:45,Kurýr Plus,Hradec Králové,2
+B0757,2026-10-28 05:46,TransLib,Brno,2
+B0758,2026-10-28 05:51,SeverCargo,Ostrava,1
+B0759,2026-10-28 06:24,TransLib,Wrocław,2
+B0760,2026-10-28 07:38,SeverCargo,Brno,2
+B0761,2026-10-28 07:44,TransLib,Wrocław,2
+B0762,2026-10-28 07:58,EuroBox,Plzeň,1
+B0763,2026-10-28 09:36,SeverCargo,Plzeň,2
+B0764,2026-10-28 09:57,TransLib,Brno,2
+B0765,2026-10-28 10:34,TransLib,Praha,2
+B0766,2026-10-28 11:38,EuroBox,Drážďany,2
+B0767,2026-10-28 13:35,SeverCargo,Brno,2
+B0768,2026-10-28 13:37,SeverCargo,Wrocław,2
+B0769,2026-10-28 14:08,SeverCargo,Drážďany,2
+B0770,2026-10-28 15:59,EuroBox,Drážďany,2
+B0771,2026-10-28 16:13,TransLib,Hradec Králové,2
+B0772,2026-10-28 16:58,EuroBox,Plzeň,2
+B0773,2026-10-28 18:59,TransLib,Wrocław,1
+B0774,2026-10-28 19:11,SeverCargo,Plzeň,2
+B0775,2026-10-28 20:05,EuroBox,Praha,1
+B0776,2026-10-28 20:58,TransLib,Wrocław,2
+B0777,2026-10-28 22:18,EuroBox,Wrocław,2
+B0778,2026-10-28 23:50,TransLib,Brno,2
+B0779,2026-10-28 23:52,TransLib,Wrocław,2
+B0780,2026-10-29 00:44,EuroBox,Plzeň,2
+B0781,2026-10-29 02:02,SeverCargo,Plzeň,2
+B0782,2026-10-29 02:22,EuroBox,Plzeň,2
+B0783,2026-10-29 02:26,TransLib,Praha,2
+B0784,2026-10-29 02:40,SeverCargo,Hradec Králové,2
+B0785,2026-10-29 03:03,TransLib,Wrocław,1
+B0786,2026-10-29 03:52,SeverCargo,Brno,1
+B0787,2026-10-29 04:15,EuroBox,Plzeň,2
+B0788,2026-10-29 04:28,EuroBox,Wrocław,2
+B0789,2026-10-29 04:34,TransLib,Drážďany,2
+B0790,2026-10-29 04:49,TransLib,Brno,2
+B0791,2026-10-29 05:00,TransLib,Ostrava,2
+B0792,2026-10-29 05:14,TransLib,Plzeň,2
+B0793,2026-10-29 05:14,TransLib,Brno,2
+B0794,2026-10-29 05:54,EuroBox,Hradec Králové,2
+B0795,2026-10-29 06:45,SeverCargo,Plzeň,1
+B0796,2026-10-29 08:12,TransLib,Hradec Králové,2
+B0797,2026-10-29 09:06,TransLib,Praha,2
+B0798,2026-10-29 09:59,EuroBox,Brno,2
+B0799,2026-10-29 10:55,EuroBox,Plzeň,2
+B0800,2026-10-29 11:19,EuroBox,Brno,2
+B0801,2026-10-29 11:29,TransLib,Drážďany,1
+B0802,2026-10-29 12:40,TransLib,Ostrava,2
+B0803,2026-10-29 13:13,EuroBox,Praha,1
+B0804,2026-10-29 14:04,TransLib,Wrocław,2
+B0805,2026-10-29 15:53,EuroBox,Praha,1
+B0806,2026-10-29 16:24,Kurýr Plus,Brno,2
+B0807,2026-10-29 17:41,Kurýr Plus,Brno,2
+B0808,2026-10-29 18:05,TransLib,Hradec Králové,2
+B0809,2026-10-29 23:43,TransLib,Brno,2
+B0810,2026-10-30 00:10,EuroBox,Brno,2
+B0811,2026-10-30 00:11,SeverCargo,Plzeň,2
+B0812,2026-10-30 01:13,TransLib,Hradec Králové,2
+B0813,2026-10-30 01:44,EuroBox,Drážďany,2
+B0814,2026-10-30 01:50,EuroBox,Ostrava,2
+B0815,2026-10-30 01:52,EuroBox,Plzeň,2
+B0816,2026-10-30 01:54,EuroBox,Hradec Králové,2
+B0817,2026-10-30 01:56,SeverCargo,Wrocław,2
+B0818,2026-10-30 02:15,SeverCargo,Drážďany,2
+B0819,2026-10-30 02:22,SeverCargo,Drážďany,2
+B0820,2026-10-30 02:32,TransLib,Praha,2
+B0821,2026-10-30 02:44,TransLib,Ostrava,2
+B0822,2026-10-30 02:47,EuroBox,Brno,2
+B0823,2026-10-30 02:52,SeverCargo,Brno,1
+B0824,2026-10-30 02:58,SeverCargo,Plzeň,2
+B0825,2026-10-30 03:10,EuroBox,Plzeň,2
+B0826,2026-10-30 03:12,SeverCargo,Hradec Králové,1
+B0827,2026-10-30 03:17,Kurýr Plus,Plzeň,1
+B0828,2026-10-30 03:21,EuroBox,Wrocław,2
+B0829,2026-10-30 03:49,EuroBox,Drážďany,2
+B0830,2026-10-30 04:03,SeverCargo,Hradec Králové,2
+B0831,2026-10-30 04:09,Kurýr Plus,Hradec Králové,2
+B0832,2026-10-30 04:41,TransLib,Plzeň,2
+B0833,2026-10-30 04:43,SeverCargo,Hradec Králové,2
+B0834,2026-10-30 05:34,TransLib,Hradec Králové,2
+B0835,2026-10-30 05:36,TransLib,Hradec Králové,2
+B0836,2026-10-30 05:55,Kurýr Plus,Brno,1
+B0837,2026-10-30 06:09,Kurýr Plus,Plzeň,1
+B0838,2026-10-30 06:46,Kurýr Plus,Hradec Králové,2
+B0839,2026-10-30 06:49,TransLib,Ostrava,2
+B0840,2026-10-30 07:14,TransLib,Wrocław,2
+B0841,2026-10-30 08:24,Kurýr Plus,Wrocław,2
+B0842,2026-10-30 09:23,SeverCargo,Praha,2
+B0843,2026-10-30 10:48,EuroBox,Drážďany,2
+B0844,2026-10-30 10:53,TransLib,Brno,2
+B0845,2026-10-30 11:21,TransLib,Brno,2
+B0846,2026-10-30 12:34,TransLib,Praha,2
+B0847,2026-10-30 15:06,EuroBox,Brno,2
+B0848,2026-10-30 15:25,Kurýr Plus,Wrocław,1
+B0849,2026-10-30 16:07,TransLib,Brno,2
+B0850,2026-10-30 18:01,TransLib,Plzeň,2
+B0851,2026-10-30 19:11,TransLib,Wrocław,2
+B0852,2026-10-30 19:25,Kurýr Plus,Drážďany,2
+B0853,2026-10-30 20:02,TransLib,Wrocław,2
+B0854,2026-10-30 20:40,EuroBox,Ostrava,2
+B0855,2026-10-30 20:53,SeverCargo,Ostrava,1
+B0856,2026-10-30 21:36,TransLib,Plzeň,2
+B0857,2026-10-30 21:39,Kurýr Plus,Praha,2
+B0858,2026-10-30 22:01,EuroBox,Ostrava,2
+B0859,2026-10-30 22:28,TransLib,Ostrava,2
+B0860,2026-10-30 22:32,SeverCargo,Drážďany,2
+B0861,2026-10-30 22:43,Kurýr Plus,Brno,2
+B0862,2026-10-30 23:02,TransLib,Ostrava,1
+B0863,2026-10-30 23:08,TransLib,Ostrava,2
+B0864,2026-10-31 00:37,Kurýr Plus,Wrocław,2
+B0865,2026-10-31 00:48,TransLib,Brno,2
+B0866,2026-10-31 02:35,Kurýr Plus,Hradec Králové,2
+B0867,2026-10-31 03:35,SeverCargo,Plzeň,1
+B0868,2026-10-31 03:41,TransLib,Praha,2
+B0869,2026-10-31 03:53,TransLib,Plzeň,2
+B0870,2026-10-31 04:47,EuroBox,Drážďany,2
+B0871,2026-10-31 05:29,EuroBox,Brno,2
+B0872,2026-10-31 05:59,SeverCargo,Wrocław,2
+B0873,2026-10-31 06:49,TransLib,Plzeň,2
+B0874,2026-10-31 07:23,EuroBox,Drážďany,2
+B0875,2026-10-31 08:20,TransLib,Plzeň,2
+B0876,2026-10-31 09:30,Kurýr Plus,Brno,2
+B0877,2026-10-31 09:43,EuroBox,Ostrava,2
+B0878,2026-10-31 10:46,SeverCargo,Hradec Králové,2
+B0879,2026-10-31 11:17,EuroBox,Brno,2
+B0880,2026-10-31 18:04,SeverCargo,Wrocław,2
+B0881,2026-10-31 18:16,TransLib,Praha,1
+B0882,2026-10-31 19:54,SeverCargo,Brno,2
+B0883,2026-10-31 20:38,EuroBox,Drážďany,2
+B0884,2026-10-31 22:16,EuroBox,Praha,2
+B0885,2026-11-01 02:41,Kurýr Plus,Ostrava,2
+B0886,2026-11-01 03:02,TransLib,Brno,2
+B0887,2026-11-01 06:39,TransLib,Plzeň,2
+B0888,2026-11-01 14:53,TransLib,Wrocław,1
+B0889,2026-11-01 22:29,SeverCargo,Brno,1

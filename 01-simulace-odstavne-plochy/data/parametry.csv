@@ -1,0 +1,13 @@
+parametr,hodnota,popis
+kapacita_odstavne_plochy,50,míst pro nástavby na dvoře (dnes)
+pocet_ramp,6,vykládacích ramp
+provoz_ramp_od,6,"hodina, kdy začíná třídění (rampy pracují 6–22)"
+provoz_ramp_do,22,"hodina, kdy třídění končí"
+zpracovani_min,40,doba zpracování jedné nástavby na rampě – minimum (min)
+zpracovani_modus,60,nejčastější doba zpracování (min)
+zpracovani_max,100,maximum (min); trojúhelníkové rozdělení
+presun_tahacem_min,5,přesun nástavby mezi plochou a rampou terminálovým tahačem (min)
+pocet_tahacu,2,terminálové tahače
+odvoz_prazdne_min_h,1,prázdná nástavba čeká na odvoz dopravcem – minimum (hodiny)
+odvoz_prazdne_modus_h,5,nejčastější doba čekání prázdné nástavby na odvoz (h)
+odvoz_prazdne_max_h,14,maximum (h); trojúhelníkové rozdělení

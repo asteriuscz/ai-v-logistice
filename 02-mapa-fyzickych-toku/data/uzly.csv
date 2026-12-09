@@ -1,0 +1,168 @@
+id,typ,nazev,mesto,zeme,lat,lon,fixni_naklady_eur_rok,kapacita_vydej_t_rok,segment
+Z1,závod,Závod Hradec Králové,Hradec Králové,CZ,50.209,15.832,,,
+Z2,závod,Závod Győr,Győr,HU,47.687,17.65,,,
+Z3,závod,Závod Poznań,Poznań,PL,52.406,16.925,,,
+S1,sklad,Sklad Praha-Rudná,Rudná,CZ,50.035,14.234,210000.0,1200.0,
+S2,sklad,Sklad Norimberk,Nürnberg,DE,49.452,11.077,260000.0,2400.0,
+S3,sklad,Sklad Vídeň,Wien,AT,48.208,16.373,190000.0,1900.0,
+S4,sklad,Sklad Lipsko,Leipzig,DE,51.34,12.375,200000.0,1300.0,
+K001,zákazník,Hobbymarket München 001,München,DE,48.2419,11.3232,,,hobbymarket
+K002,zákazník,Hobbymarket Graz 002,Graz,AT,46.7997,15.5294,,,hobbymarket
+K003,zákazník,E-shop Brno 003,Brno,CZ,49.2746,17.1353,,,e-shop
+K004,zákazník,Zahradní centrum Dresden 004,Dresden,DE,50.937,14.2194,,,zahradní centrum
+K005,zákazník,Hobbymarket Stuttgart 005,Stuttgart,DE,48.8746,9.3138,,,hobbymarket
+K006,zákazník,Zahradní centrum Kraków 006,Kraków,PL,50.2274,20.0038,,,zahradní centrum
+K007,zákazník,Hobbymarket Bruxelles 007,Bruxelles,BE,50.7689,4.5845,,,hobbymarket
+K008,zákazník,Hobbymarket München 008,München,DE,47.9265,11.8365,,,hobbymarket
+K009,zákazník,Zahradní centrum Linz 009,Linz,AT,48.3152,14.6361,,,zahradní centrum
+K010,zákazník,Zahradní centrum Frankfurt 010,Frankfurt,DE,50.1859,8.8726,,,zahradní centrum
+K011,zákazník,Zahradní centrum Milano 011,Milano,IT,45.5504,9.3898,,,zahradní centrum
+K012,zákazník,Hobbymarket Zürich 012,Zürich,CH,47.3555,7.8655,,,hobbymarket
+K013,zákazník,Hobbymarket Graz 013,Graz,AT,47.0838,15.3735,,,hobbymarket
+K014,zákazník,Hobbymarket Warszawa 014,Warszawa,PL,52.2619,21.0467,,,hobbymarket
+K015,zákazník,Zahradní centrum Ostrava 015,Ostrava,CZ,49.6449,18.3267,,,zahradní centrum
+K016,zákazník,E-shop Gdańsk 016,Gdańsk,PL,54.3666,18.6799,,,e-shop
+K017,zákazník,Zahradní centrum Praha 017,Praha,CZ,50.0843,14.4684,,,zahradní centrum
+K018,zákazník,E-shop Stuttgart 018,Stuttgart,DE,48.8915,9.0874,,,e-shop
+K019,zákazník,Zahradní centrum Frankfurt 019,Frankfurt,DE,50.1864,8.699,,,zahradní centrum
+K020,zákazník,Zahradní centrum Köln 020,Köln,DE,50.9843,7.1155,,,zahradní centrum
+K021,zákazník,Hobbymarket Plzeň 021,Plzeň,CZ,49.7575,13.3917,,,hobbymarket
+K022,zákazník,Zahradní centrum Praha 022,Praha,CZ,50.0057,14.1608,,,zahradní centrum
+K023,zákazník,Zahradní centrum Linz 023,Linz,AT,48.1255,14.179,,,zahradní centrum
+K024,zákazník,Hobbymarket Berlin 024,Berlin,DE,52.455,13.4669,,,hobbymarket
+K025,zákazník,Hobbymarket Praha 025,Praha,CZ,49.9925,14.3101,,,hobbymarket
+K026,zákazník,Zahradní centrum Dresden 026,Dresden,DE,51.0265,13.7015,,,zahradní centrum
+K027,zákazník,Zahradní centrum München 027,München,DE,48.3241,11.846,,,zahradní centrum
+K028,zákazník,Zahradní centrum Wien 028,Wien,AT,48.064,16.4911,,,zahradní centrum
+K029,zákazník,Zahradní centrum Praha 029,Praha,CZ,50.1371,14.8228,,,zahradní centrum
+K030,zákazník,Hobbymarket Frankfurt 030,Frankfurt,DE,50.2275,8.7976,,,hobbymarket
+K031,zákazník,E-shop Köln 031,Köln,DE,50.8056,7.086,,,e-shop
+K032,zákazník,Zahradní centrum Rotterdam 032,Rotterdam,NL,51.7603,4.4577,,,zahradní centrum
+K033,zákazník,Hobbymarket Wrocław 033,Wrocław,PL,51.2223,17.0206,,,hobbymarket
+K034,zákazník,Zahradní centrum Wien 034,Wien,AT,48.2107,16.4011,,,zahradní centrum
+K035,zákazník,Zahradní centrum Stuttgart 035,Stuttgart,DE,48.88,9.5743,,,zahradní centrum
+K036,zákazník,Zahradní centrum Milano 036,Milano,IT,45.2862,9.207,,,zahradní centrum
+K037,zákazník,Zahradní centrum Bratislava 037,Bratislava,SK,47.9305,17.2287,,,zahradní centrum
+K038,zákazník,Hobbymarket Praha 038,Praha,CZ,49.9975,14.0643,,,hobbymarket
+K039,zákazník,Hobbymarket Bruxelles 039,Bruxelles,BE,50.8695,4.3557,,,hobbymarket
+K040,zákazník,Hobbymarket Stuttgart 040,Stuttgart,DE,48.9628,9.1189,,,hobbymarket
+K041,zákazník,Hobbymarket Budapest 041,Budapest,HU,47.4835,18.9506,,,hobbymarket
+K042,zákazník,E-shop Stuttgart 042,Stuttgart,DE,48.8953,8.9949,,,e-shop
+K043,zákazník,Zahradní centrum Frankfurt 043,Frankfurt,DE,50.2873,8.6864,,,zahradní centrum
+K044,zákazník,Zahradní centrum Budapest 044,Budapest,HU,47.3306,19.4649,,,zahradní centrum
+K045,zákazník,Zahradní centrum Köln 045,Köln,DE,50.9607,6.9703,,,zahradní centrum
+K046,zákazník,Zahradní centrum Brno 046,Brno,CZ,49.1219,16.661,,,zahradní centrum
+K047,zákazník,Zahradní centrum Košice 047,Košice,SK,48.7797,21.1379,,,zahradní centrum
+K048,zákazník,Hobbymarket München 048,München,DE,48.1256,11.6284,,,hobbymarket
+K049,zákazník,E-shop Warszawa 049,Warszawa,PL,52.3265,21.0582,,,e-shop
+K050,zákazník,Zahradní centrum Bratislava 050,Bratislava,SK,48.0738,16.923,,,zahradní centrum
+K051,zákazník,Hobbymarket Wien 051,Wien,AT,48.4023,16.3816,,,hobbymarket
+K052,zákazník,Hobbymarket Dresden 052,Dresden,DE,51.0365,13.4209,,,hobbymarket
+K053,zákazník,Zahradní centrum Praha 053,Praha,CZ,49.9532,14.3906,,,zahradní centrum
+K054,zákazník,Hobbymarket Brno 054,Brno,CZ,49.0885,16.5956,,,hobbymarket
+K055,zákazník,Zahradní centrum Brno 055,Brno,CZ,49.112,16.4463,,,zahradní centrum
+K056,zákazník,Zahradní centrum Salzburg 056,Salzburg,AT,47.9147,12.9514,,,zahradní centrum
+K057,zákazník,E-shop Košice 057,Košice,SK,48.703,21.3122,,,e-shop
+K058,zákazník,E-shop Hannover 058,Hannover,DE,52.3299,9.6884,,,e-shop
+K059,zákazník,Hobbymarket Berlin 059,Berlin,DE,52.4987,13.2992,,,hobbymarket
+K060,zákazník,Zahradní centrum Wrocław 060,Wrocław,PL,51.0479,17.1223,,,zahradní centrum
+K061,zákazník,Zahradní centrum Ostrava 061,Ostrava,CZ,49.6858,18.0352,,,zahradní centrum
+K062,zákazník,Zahradní centrum Stuttgart 062,Stuttgart,DE,48.8595,9.0768,,,zahradní centrum
+K063,zákazník,Zahradní centrum Brno 063,Brno,CZ,48.852,16.5386,,,zahradní centrum
+K064,zákazník,Zahradní centrum Hamburg 064,Hamburg,DE,53.6034,10.0673,,,zahradní centrum
+K065,zákazník,Hobbymarket Bruxelles 065,Bruxelles,BE,50.8227,4.4998,,,hobbymarket
+K066,zákazník,Zahradní centrum Zagreb 066,Zagreb,HR,45.5336,16.1636,,,zahradní centrum
+K067,zákazník,E-shop Berlin 067,Berlin,DE,52.685,13.7049,,,e-shop
+K068,zákazník,Zahradní centrum Stuttgart 068,Stuttgart,DE,48.8885,9.5144,,,zahradní centrum
+K069,zákazník,E-shop Warszawa 069,Warszawa,PL,52.2605,21.053,,,e-shop
+K070,zákazník,Zahradní centrum Stuttgart 070,Stuttgart,DE,49.0214,9.0755,,,zahradní centrum
+K071,zákazník,Zahradní centrum Košice 071,Košice,SK,48.7521,21.4456,,,zahradní centrum
+K072,zákazník,Zahradní centrum Hannover 072,Hannover,DE,52.2981,9.8207,,,zahradní centrum
+K073,zákazník,Zahradní centrum Kraków 073,Kraków,PL,49.9673,19.7891,,,zahradní centrum
+K074,zákazník,Zahradní centrum Milano 074,Milano,IT,45.4429,9.522,,,zahradní centrum
+K075,zákazník,Hobbymarket Rotterdam 075,Rotterdam,NL,51.9227,4.4396,,,hobbymarket
+K076,zákazník,Hobbymarket Wien 076,Wien,AT,48.2614,16.5304,,,hobbymarket
+K077,zákazník,Hobbymarket München 077,München,DE,48.019,11.1745,,,hobbymarket
+K078,zákazník,Zahradní centrum Milano 078,Milano,IT,45.4695,9.2416,,,zahradní centrum
+K079,zákazník,Zahradní centrum Berlin 079,Berlin,DE,52.4921,13.5006,,,zahradní centrum
+K080,zákazník,Hobbymarket Frankfurt 080,Frankfurt,DE,50.2697,8.2901,,,hobbymarket
+K081,zákazník,Zahradní centrum Frankfurt 081,Frankfurt,DE,50.2854,8.7895,,,zahradní centrum
+K082,zákazník,Hobbymarket Salzburg 082,Salzburg,AT,47.7758,12.9747,,,hobbymarket
+K083,zákazník,Hobbymarket Brno 083,Brno,CZ,49.0872,16.3346,,,hobbymarket
+K084,zákazník,Hobbymarket Hamburg 084,Hamburg,DE,53.564,10.1047,,,hobbymarket
+K085,zákazník,Hobbymarket Berlin 085,Berlin,DE,52.5646,13.4851,,,hobbymarket
+K086,zákazník,Zahradní centrum Wien 086,Wien,AT,48.1168,16.1973,,,zahradní centrum
+K087,zákazník,E-shop Brno 087,Brno,CZ,49.1885,16.9742,,,e-shop
+K088,zákazník,Zahradní centrum Wien 088,Wien,AT,48.3669,16.2849,,,zahradní centrum
+K089,zákazník,Zahradní centrum Bratislava 089,Bratislava,SK,48.1173,17.1985,,,zahradní centrum
+K090,zákazník,Zahradní centrum Rotterdam 090,Rotterdam,NL,51.984,4.6152,,,zahradní centrum
+K091,zákazník,Hobbymarket Zürich 091,Zürich,CH,47.5547,8.7166,,,hobbymarket
+K092,zákazník,Zahradní centrum München 092,München,DE,48.2007,11.3868,,,zahradní centrum
+K093,zákazník,Hobbymarket Milano 093,Milano,IT,45.3195,9.3193,,,hobbymarket
+K094,zákazník,Hobbymarket Kraków 094,Kraków,PL,50.2365,20.0715,,,hobbymarket
+K095,zákazník,Zahradní centrum Graz 095,Graz,AT,47.1156,15.6532,,,zahradní centrum
+K096,zákazník,Zahradní centrum Linz 096,Linz,AT,48.3255,13.985,,,zahradní centrum
+K097,zákazník,Zahradní centrum Bratislava 097,Bratislava,SK,47.9282,17.4546,,,zahradní centrum
+K098,zákazník,Hobbymarket Zürich 098,Zürich,CH,47.467,8.5035,,,hobbymarket
+K099,zákazník,Zahradní centrum Köln 099,Köln,DE,50.9611,6.8454,,,zahradní centrum
+K100,zákazník,Hobbymarket Wien 100,Wien,AT,48.2166,16.3898,,,hobbymarket
+K101,zákazník,Zahradní centrum Wrocław 101,Wrocław,PL,51.0171,16.8625,,,zahradní centrum
+K102,zákazník,E-shop München 102,München,DE,48.2867,11.2912,,,e-shop
+K103,zákazník,Hobbymarket Wien 103,Wien,AT,48.1905,16.3414,,,hobbymarket
+K104,zákazník,Hobbymarket Hannover 104,Hannover,DE,52.6014,9.802,,,hobbymarket
+K105,zákazník,Zahradní centrum Warszawa 105,Warszawa,PL,52.0041,20.979,,,zahradní centrum
+K106,zákazník,E-shop Berlin 106,Berlin,DE,52.5431,12.9831,,,e-shop
+K107,zákazník,Hobbymarket Wien 107,Wien,AT,48.2248,16.5622,,,hobbymarket
+K108,zákazník,Zahradní centrum Amsterdam 108,Amsterdam,NL,52.3879,5.0931,,,zahradní centrum
+K109,zákazník,Hobbymarket Graz 109,Graz,AT,46.9888,15.5188,,,hobbymarket
+K110,zákazník,Zahradní centrum Stuttgart 110,Stuttgart,DE,48.6508,9.2859,,,zahradní centrum
+K111,zákazník,E-shop Linz 111,Linz,AT,48.3304,14.3466,,,e-shop
+K112,zákazník,Zahradní centrum Stuttgart 112,Stuttgart,DE,48.6419,9.2485,,,zahradní centrum
+K113,zákazník,Zahradní centrum Salzburg 113,Salzburg,AT,47.9883,12.9263,,,zahradní centrum
+K114,zákazník,Hobbymarket Hamburg 114,Hamburg,DE,53.61,9.836,,,hobbymarket
+K115,zákazník,E-shop Frankfurt 115,Frankfurt,DE,50.2192,8.7575,,,e-shop
+K116,zákazník,E-shop Berlin 116,Berlin,DE,52.4095,13.2006,,,e-shop
+K117,zákazník,Zahradní centrum Hamburg 117,Hamburg,DE,53.7267,10.3605,,,zahradní centrum
+K118,zákazník,E-shop Bratislava 118,Bratislava,SK,48.0185,16.9064,,,e-shop
+K119,zákazník,Zahradní centrum Köln 119,Köln,DE,50.9987,7.1878,,,zahradní centrum
+K120,zákazník,E-shop Ostrava 120,Ostrava,CZ,49.8931,18.427,,,e-shop
+K121,zákazník,Hobbymarket Linz 121,Linz,AT,48.6983,14.3863,,,hobbymarket
+K122,zákazník,Hobbymarket Rotterdam 122,Rotterdam,NL,51.9933,4.382,,,hobbymarket
+K123,zákazník,Zahradní centrum Stuttgart 123,Stuttgart,DE,48.8307,9.3877,,,zahradní centrum
+K124,zákazník,Hobbymarket Stuttgart 124,Stuttgart,DE,48.8911,9.1124,,,hobbymarket
+K125,zákazník,Zahradní centrum Stuttgart 125,Stuttgart,DE,48.8058,9.2762,,,zahradní centrum
+K126,zákazník,Zahradní centrum Hamburg 126,Hamburg,DE,53.3878,9.9572,,,zahradní centrum
+K127,zákazník,E-shop Linz 127,Linz,AT,48.3144,14.5425,,,e-shop
+K128,zákazník,Zahradní centrum Gdańsk 128,Gdańsk,PL,54.1307,18.7773,,,zahradní centrum
+K129,zákazník,E-shop Brno 129,Brno,CZ,49.2313,16.5352,,,e-shop
+K130,zákazník,Zahradní centrum Bratislava 130,Bratislava,SK,48.1415,17.1537,,,zahradní centrum
+K131,zákazník,Zahradní centrum Milano 131,Milano,IT,45.2979,9.0082,,,zahradní centrum
+K132,zákazník,Zahradní centrum Budapest 132,Budapest,HU,47.7069,19.0819,,,zahradní centrum
+K133,zákazník,Hobbymarket Warszawa 133,Warszawa,PL,52.3472,20.7642,,,hobbymarket
+K134,zákazník,E-shop Rotterdam 134,Rotterdam,NL,51.9138,4.1394,,,e-shop
+K135,zákazník,Zahradní centrum Köln 135,Köln,DE,50.7626,6.8477,,,zahradní centrum
+K136,zákazník,Zahradní centrum Linz 136,Linz,AT,48.3724,14.1735,,,zahradní centrum
+K137,zákazník,Hobbymarket Warszawa 137,Warszawa,PL,52.2359,21.5441,,,hobbymarket
+K138,zákazník,Zahradní centrum Amsterdam 138,Amsterdam,NL,52.1366,4.9164,,,zahradní centrum
+K139,zákazník,E-shop Stuttgart 139,Stuttgart,DE,48.8003,9.4105,,,e-shop
+K140,zákazník,Hobbymarket Budapest 140,Budapest,HU,47.6426,19.2291,,,hobbymarket
+K141,zákazník,Zahradní centrum Wien 141,Wien,AT,48.1879,16.3199,,,zahradní centrum
+K142,zákazník,Zahradní centrum Hannover 142,Hannover,DE,52.4212,9.5004,,,zahradní centrum
+K143,zákazník,Zahradní centrum Hamburg 143,Hamburg,DE,53.5451,10.0094,,,zahradní centrum
+K144,zákazník,Zahradní centrum Stuttgart 144,Stuttgart,DE,48.8768,9.1613,,,zahradní centrum
+K145,zákazník,E-shop Milano 145,Milano,IT,45.3116,9.0501,,,e-shop
+K146,zákazník,Hobbymarket Köln 146,Köln,DE,50.9543,6.593,,,hobbymarket
+K147,zákazník,Hobbymarket Hamburg 147,Hamburg,DE,53.4657,9.8277,,,hobbymarket
+K148,zákazník,Hobbymarket Dresden 148,Dresden,DE,51.1896,13.6119,,,hobbymarket
+K149,zákazník,Zahradní centrum Hamburg 149,Hamburg,DE,53.4031,10.1366,,,zahradní centrum
+K150,zákazník,Zahradní centrum Frankfurt 150,Frankfurt,DE,50.0573,8.9305,,,zahradní centrum
+K151,zákazník,Zahradní centrum Bruxelles 151,Bruxelles,BE,50.8352,4.4799,,,zahradní centrum
+K152,zákazník,Zahradní centrum Stuttgart 152,Stuttgart,DE,48.7485,9.2253,,,zahradní centrum
+K153,zákazník,E-shop Wien 153,Wien,AT,48.456,16.4259,,,e-shop
+K154,zákazník,E-shop Köln 154,Köln,DE,50.7806,6.9263,,,e-shop
+K155,zákazník,Zahradní centrum Salzburg 155,Salzburg,AT,48.0919,12.9852,,,zahradní centrum
+K156,zákazník,Zahradní centrum Hamburg 156,Hamburg,DE,53.6959,10.1082,,,zahradní centrum
+K157,zákazník,Zahradní centrum Kraków 157,Kraków,PL,50.1366,20.0679,,,zahradní centrum
+K158,zákazník,Zahradní centrum Praha 158,Praha,CZ,50.1357,14.4589,,,zahradní centrum
+K159,zákazník,Hobbymarket München 159,München,DE,48.0724,11.5837,,,hobbymarket
+K160,zákazník,Zahradní centrum Warszawa 160,Warszawa,PL,52.2947,21.1904,,,zahradní centrum
